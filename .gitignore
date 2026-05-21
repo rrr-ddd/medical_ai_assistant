@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+*.log
+media/
+staticfiles/
+
+# virtual environment
+venv/
+env/
+
+# environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# frontend (HBuilder / uni-app)
+unpackage/
+dist/
+node_modules/
+
+# zip files (你现在的压缩包也可以不传)
+*.zip
